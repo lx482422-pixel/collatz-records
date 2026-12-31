@@ -8,6 +8,8 @@
 
 **第三篇预印本** · [奇数考拉兹新高终点的固定差分类](fixed-translates/README.zh-CN.md) · [英文证明](fixed-translates/Dichotomy.md) · [PDF](fixed-translates/Dichotomy.pdf) · [单项判定](fixed-translates/decide.js)
 
+**第四篇预印本** · [奇数考拉兹新高终点差集的三进制边界](ternary-boundary/README.zh-CN.md) · [英文证明](ternary-boundary/Boundary.md) · [PDF](ternary-boundary/Boundary.pdf) · [验证程序](ternary-boundary/verify.js)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$
