@@ -1,0 +1,7 @@
+80 and 104, state after 6 steps (0,1), first hit at 9, mismatches 4 PASS
+all starts at depths 1..16, total 131070
+equal counts with final mismatch 9435 of which difference divisible by three 2721
+first synchronization prefixes 801
+live weight numerator at 16, denominator 5^16 32420697408
+simple walk first-return law 1..24 PASS
+PASS
