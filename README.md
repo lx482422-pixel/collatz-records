@@ -10,6 +10,8 @@
 
 **Fourth preprint** · [The 3-adic boundary of differences of odd Collatz records](ternary-boundary/Boundary.md) · [PDF](ternary-boundary/Boundary.pdf) · [Verification code](ternary-boundary/verify.js) · [中文说明](ternary-boundary/README.zh-CN.md)
 
+**Fifth preprint** · [Exact returns and synchronization for Collatz paths at distance 24](exact-returns/Returns.md) · [PDF](exact-returns/Returns.pdf) · [Verification code](exact-returns/verify.js) · [中文说明](exact-returns/README.zh-CN.md)
+
 Two odd Collatz paths starting at 31 and 125 both reach 47 in one odd step. Both set a height record at 161 on step four. How many different record values remain when we count that endpoint once?
 
 The paper studies the odd map $U(x)=(3x+1)/2^{v_2(3x+1)}$. A record exceeds **every** earlier odd state, including the start. At depth $n$ we restrict the final value to $[3^n,3^{n+1})$.

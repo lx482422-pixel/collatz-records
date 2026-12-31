@@ -10,6 +10,8 @@
 
 **第四篇预印本** · [奇数考拉兹新高终点差集的三进制边界](ternary-boundary/README.zh-CN.md) · [英文证明](ternary-boundary/Boundary.md) · [PDF](ternary-boundary/Boundary.pdf) · [验证程序](ternary-boundary/verify.js)
 
+**第五篇预印本** · [两条相差 24 的考拉兹轨道，要等多久才能同步？](exact-returns/README.zh-CN.md) · [英文证明](exact-returns/Returns.md) · [PDF](exact-returns/Returns.pdf) · [验证程序](exact-returns/verify.js)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$
