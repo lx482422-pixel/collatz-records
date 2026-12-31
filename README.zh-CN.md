@@ -4,6 +4,8 @@
 
 [英文正文与证明](PAPER.md) · [PDF](PAPER.pdf) · [验证程序](verify.py) · [完整输出](checks.txt)
 
+**第二篇预印本** · [差 24 的两条轨道最早能在哪一轮相遇？](first-meetings/README.zh-CN.md) · [英文证明](first-meetings/First_meetings.md) · [PDF](first-meetings/First_meetings.pdf) · [验证程序](first-meetings/verify.py)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$

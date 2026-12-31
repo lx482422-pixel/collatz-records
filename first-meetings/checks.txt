@@ -1,0 +1,12 @@
+8 affine entries and all small-gap obstructions: OK
+all meeting dates k=7..80, two starts per class, x>=9^m, cases: 5138
+residue, starts, final: 349461 282430100757 282430100781 286283369465
+m=12 first meetings: [(3, 1), (4, 1), (5, 1), (6, 1), (7, 1), (8, 1), (9, 1)]
+j,m,t,classes: 1 26 23 1
+j,m,t,classes: 2 40 36 8
+j,m,t,classes: 3 53 50 92
+j,m,t,classes: 4 67 64 1240
+exhaustive pairs: 1341 plus 100 longer tests, last m: 1380
+remaining steps: [(3, 58), (4, 42)]
+j=100, distinct starting classes at least: 4263922105858867473616875980626808004170043950220866217454060204993425568337714068959591674022549584075804704579131206748462002
+PASS
