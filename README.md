@@ -2,7 +2,7 @@
 
 **Li Xiang (李响)** · Research preprint · v1.0.0 · 31 December 2026
 
-[Read the paper](PAPER.md) · [中文说明](README.zh-CN.md) · [Verification code](verify.py) · [Expected output](checks.txt)
+[Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [中文说明](README.zh-CN.md) · [Verification code](verify.py) · [Expected output](checks.txt)
 
 Two odd Collatz paths starting at 31 and 125 both reach 47 in one odd step. Both set a height record at 161 on step four. How many different record values remain when we count that endpoint once?
 
