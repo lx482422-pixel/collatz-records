@@ -6,6 +6,8 @@
 
 **第二篇预印本** · [差 24 的两条轨道最早能在哪一轮相遇？](first-meetings/README.zh-CN.md) · [英文证明](first-meetings/First_meetings.md) · [PDF](first-meetings/First_meetings.pdf) · [验证程序](first-meetings/verify.py)
 
+**第三篇预印本** · [奇数考拉兹新高终点的固定差分类](fixed-translates/README.zh-CN.md) · [英文证明](fixed-translates/Dichotomy.md) · [PDF](fixed-translates/Dichotomy.pdf) · [单项判定](fixed-translates/decide.js)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$

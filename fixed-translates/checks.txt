@@ -1,0 +1,16 @@
+bridges and sample shifts 1..4096 OK
+critical root, slope, tail cut and final lower bound OK
+graph 59784 108002
+positive tests for t=229/100 59784 59784
+positive tests for t=11/5 59784 59784
+symmetric and unequal costs 21133 48674 7517 531441 531441
+14-bit reduction: all residues and 2..63 OK
+14 sums 4191 9374 15691 19206
+symmetric, combined, possible, total 1006133 1018205 1045641 4782969
+first shifts 6,9,18,21,24,27,30,36,45,51,54,57
+first shifts 3,6,9,18,21,24,27,30,36,45,51,54,57
+explicit affine witness at d=111 OK
+compressed search: cycles, latest round, first attaining it 11 35 264897
+finite scan: N, high, extinct, open, latest depth, first attaining it 1000000 218159 781841 0 62 111
+depth:count -27:2 -25:1 -22:16 -20:22 -17:149 -15:266 -13:472 -10:2373 -8:4878 -5:32921 -3:74074 -1:666667 4:12345 6:46640 8:44507 9:64722 11:22687 13:11914 14:10061 16:2637 18:1179 19:923 21:233 23:124 25:77 26:71 28:18 30:12 31:5 33:1 35:2 62:1
+PASS
