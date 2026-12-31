@@ -11,7 +11,7 @@ The paper studies the odd map $U(x)=(3x+1)/2^{v_2(3x+1)}$. A record exceeds **ev
 ## Findings
 
 - The number of distinct record endpoints has order $2^{nh}/n^{3/2}$, where $h\approx 1.505644$. Counting histories gives the same order.
-- For records at times $n$ and $n+m$ on one path, the number of distinct intermediate values is exactly $P_n A_m$. Here $P_n$ counts distinct depth-$n$ record endpoints and $A_m$ counts depth-$m$ record histories in their respective intervals. The fraction lost on passing from intermediate to final values goes to zero faster than any inverse power of $n$, uniformly in $m$.
+- For records at times $n$ and $n+m$ on one path, the number of distinct intermediate values is exactly $P_n A_m$. Here $P_n$ counts distinct record endpoints at depth $n$ and $A_m$ counts record histories at depth $m$ in their respective intervals. The fraction lost on passing from intermediate to final values goes to zero faster than any inverse power of $n$, uniformly in $m$.
 - For $m\ge3L$, the fraction of distinct final values admitting a path with an extra record at least $L$ steps from both specified times is of order $L^{-1/2}$.
 
 The arguments use a first-gap decoding estimate from [functor_vector, rStation 467, v2](https://rstation.ai/problems/collatz/papers/467) and an explicit logarithmic bound of Rhin. [Section 1](PAPER.md#1-which-records-are-counted) separates these dependencies. The preprint has not been peer reviewed. It makes no claim to resolve the Collatz conjecture.

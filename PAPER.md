@@ -69,7 +69,7 @@ The same order holds when sampling distinct middle values uniformly. The asserti
 
 ## 2. Integer histories and ternary residues
 
-Read a length-$n$ history backwards from its endpoint $y$. A word of positive integers $g=(g_1,\ldots,g_n)$ gives the numbers of factors of two removed in the corresponding forward steps, in reverse order. Write
+Read a history of length $n$ backwards from its endpoint $y$. A word of positive integers $g=(g_1,\ldots,g_n)$ gives the numbers of factors of two removed in the corresponding forward steps, in reverse order. Write
 
 $$
 S_i=\sum_{j=1}^i g_j,\qquad W_i=\sum_{j=1}^i3^{j-1}2^{-S_j},
@@ -117,7 +117,7 @@ Indeed $W_b\le(3/2)^b-1\le 3^N2^{-N}$. Thus the same record test applies at ever
 
 ## 3. Counting words by their final slack
 
-Take independent positive geometric gaps with parameter $p=1/\alpha$ and denote their product law by $Q$. Set $\lambda=\log_2(\alpha/(\alpha-1))$ and $D_i=\alpha i-S_i$. The probability of a particular length-$n$ word is
+Take independent positive geometric gaps with parameter $p=1/\alpha$ and denote their product law by $Q$. Set $\lambda=\log_2(\alpha/(\alpha-1))$ and $D_i=\alpha i-S_i$. The probability of a particular word of length $n$ is
 
 $$
 Q(g)=p^n(1-p)^{S_n-n}=B^{-n}2^{\lambda D_n}. \tag{9}
@@ -190,9 +190,9 @@ $$
 \varepsilon_r(L)= C_r\exp\!\big(-c_r\ln^2(L+2)\big). \tag{13}
 $$
 
-Moreover there is a set $G_{r,N}$ of length-$N$ words, independent of the block boundaries, such that every such $\mu$ gives it mass at least $1/2$. At most $K_r$ words in $G_{r,N}$ have the same $Y_N$, with $K_r$ independent of $N$.
+Moreover there is a set $G_{r,N}$ of words of length $N$, independent of the block boundaries, such that every such $\mu$ gives it mass at least $1/2$. At most $K_r$ words in $G_{r,N}$ have the same $Y_N$, with $K_r$ independent of $N$.
 
-**Proof.** For each $k$ apply $f_k$ to the observation of the true length-$k$ suffix. By (11), Cauchy-Schwarz, and the second moment of the sum $t$ of $k$ geometric gaps, its error probability under $\mu$ is at most
+**Proof.** For each $k$ apply $f_k$ to the observation of the true suffix of length $k$. By (11), Cauchy-Schwarz, and the second moment of the sum $t$ of $k$ geometric gaps, its error probability under $\mu$ is at most
 
 $$
 C_r(k+1)^{3r/2+1}\exp\!\big(-c\ln^2(k+2)/2\big).
