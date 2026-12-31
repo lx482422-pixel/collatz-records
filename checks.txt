@@ -1,0 +1,27 @@
+separation 1..255 and large-index arithmetic OK
+level n A_n P_n maximum_multiplicity
+linked a b distinct_middles distinct_ends L ends_with_an_extra_record
+level 1 1 1 1
+linked 1 1 1 1 1 0
+level 2 2 2 1
+linked 1 2 2 2 1 1
+level 3 3 3 1
+linked 2 2 4 4 1 2
+level 4 7 6 2
+linked 2 3 6 6 1 6
+level 5 12 10 2
+linked 3 3 9 9 1 9
+level 6 30 22 3
+linked 3 4 21 21 1 15
+level 7 85 50 4
+linked 4 4 42 42 1 30
+level 8 173 104 4
+linked 4 5 72 71 1 71
+level 9 476 254 5
+linked 5 5 120 119 1 119
+level 10 961 538 5
+linked 5 6 300 298 2 209
+level 11 2652 1302 7
+linked 6 6 660 654 2 459
+level 12 8045 3202 10
+PASS through depth 12

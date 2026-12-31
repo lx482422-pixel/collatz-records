@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the research preprint and identify the commit used."
+title: "Distinct record endpoints and linked records for the odd Collatz map"
+authors:
+  - family-names: "Li"
+    given-names: "Xiang"
+version: "1.0.0"
+date-released: 2026-12-31
+repository-code: "https://github.com/lx482422-pixel/collatz-records"
+preferred-citation:
+  type: manuscript
+  title: "Distinct record endpoints and linked records for the odd Collatz map"
+  authors:
+    - family-names: "Li"
+      given-names: "Xiang"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/lx482422-pixel/collatz-records/blob/main/PAPER.md"
