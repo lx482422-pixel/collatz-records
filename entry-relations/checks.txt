@@ -1,0 +1,7 @@
+starts 1 2 entries [1, 1, 1, 1] minima <= 4 [1, 1, 1]
+starts 1 3 entries [2, 2, 1, 1] minima <= 4 [1, 1, 1]
+starts 1 7 entries [6, 3, 2, 1] minima <= 4 [1, 1, 2]
+boundary 3 [268845752, 9451608, 17943288] (9, -13, -128) first minimum 128
+101 positive-pair boundary cases PASS
+three-point vector fits floor(z1^(5/16)) [False, True, True, True, True, True, True]
+PASS

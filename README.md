@@ -16,6 +16,10 @@
 
 **Seventh preprint** · [Sharp tails after trimming matching runs in Collatz paths](trimmed-runs/Trimmed.md) · [PDF](trimmed-runs/Trimmed.pdf) · [Verification code](trimmed-runs/verify.js) · [中文说明](trimmed-runs/README.zh-CN.md)
 
+**Eighth preprint** · [Sparse multiples of a recurrence from two coprime periods](sparse-recurrences/Sparse.md) · [PDF](sparse-recurrences/Sparse.pdf) · [Finite certificate](sparse-recurrences/verify.py) · [Cross-check](sparse-recurrences/crosscheck.py) · [中文说明](sparse-recurrences/README.zh-CN.md)
+
+**Ninth preprint** · [Integer relations between differences of two Collatz paths](entry-relations/Relations.md) · [PDF](entry-relations/Relations.pdf) · [Verification code](entry-relations/verify.py) · [中文说明](entry-relations/README.zh-CN.md)
+
 Two odd Collatz paths starting at 31 and 125 both reach 47 in one odd step. Both set a height record at 161 on step four. How many different record values remain when we count that endpoint once?
 
 The paper studies the odd map $U(x)=(3x+1)/2^{v_2(3x+1)}$. A record exceeds **every** earlier odd state, including the start. At depth $n$ we restrict the final value to $[3^n,3^{n+1})$.

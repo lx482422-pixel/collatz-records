@@ -1,0 +1,47 @@
+binary M 1 base tests 25 maximum 4
+binary M 2 base tests 1206 maximum 8
+binary M 4 base tests 46172 maximum 16
+binary T 1 maxima 6 20
+binary T 2 maxima 3 12
+binary T 4 maxima 5 10
+opposite parity even part 6
+h = 35 directions = 6 vertex totals = {9: 6}
+h = 40 directions = 1 vertex totals = {8: 1}
+h = 45 directions = 1 vertex totals = {9: 1}
+h = 50 directions = 1 vertex totals = {8: 1}
+h = 31 directions = 6 vertex totals = {10: 6}
+h = 36 directions = 6 vertex totals = {8: 6}
+h = 41 directions = 6 vertex totals = {9: 2, 10: 4}
+h = 46 directions = 6 vertex totals = {8: 1, 10: 5}
+h = 51 directions = 6 vertex totals = {8: 6}
+h = 56 directions = 6 vertex totals = {10: 6}
+h = 61 directions = 6 vertex totals = {9: 2, 10: 4}
+h = 66 directions = 6 vertex totals = {8: 1, 9: 1, 10: 4}
+h = 71 directions = 6 vertex totals = {8: 1, 9: 1, 10: 4}
+h = 76 directions = 6 vertex totals = {8: 1, 9: 1, 10: 4}
+h = 81 directions = 6 vertex totals = {8: 6}
+h = 86 directions = 6 vertex totals = {10: 6}
+h = 91 directions = 6 vertex totals = {8: 6}
+h = 32 directions = 31 vertex totals = {2: 31}
+h = 37 directions = 1 vertex totals = {10: 1}
+h = 42 directions = 1 vertex totals = {10: 1}
+h = 33 directions = 156 vertex totals = {2: 156}
+h = 38 directions = 1 vertex totals = {10: 1}
+h = 43 directions = 1 vertex totals = {9: 1}
+h = 34 directions = 1 vertex totals = {10: 1}
+h = 39 directions = 1 vertex totals = {8: 1}
+h = 44 directions = 1 vertex totals = {10: 1}
+h = 49 directions = 1 vertex totals = {10: 1}
+h = 54 directions = 1 vertex totals = {10: 1}
+h = 59 directions = 1 vertex totals = {10: 1}
+h = 64 directions = 1 vertex totals = {10: 1}
+h = 69 directions = 1 vertex totals = {8: 1}
+h = 74 directions = 1 vertex totals = {9: 1}
+h = 79 directions = 1 vertex totals = {10: 1}
+h = 84 directions = 1 vertex totals = {10: 1}
+h = 89 directions = 1 vertex totals = {10: 1}
+h = 94 directions = 1 vertex totals = {10: 1}
+representatives 36 directions 291 histogram {2: 187, 8: 32, 9: 16, 10: 56}
+faces excluded 208 candidate pairs 3057
+h=40 factorization PASS
+PASS

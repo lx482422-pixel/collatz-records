@@ -1,0 +1,8 @@
+mod 5 0 direct checks h and h+20 [(8, 2), (9, 7)]
+mod 5 1 direct checks h and h+65 [(8, 28), (9, 7), (10, 43)]
+mod 5 2 direct checks h and h+15 [(2, 31), (10, 2)]
+mod 5 3 direct checks h and h+15 [(2, 156), (9, 1), (10, 1)]
+mod 5 4 direct checks h and h+65 [(8, 2), (9, 1), (10, 10)]
+direct full systems 72 projective directions at representatives 291
+nonexceptional face checks by Frobenius PASS
+PASS
