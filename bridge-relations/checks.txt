@@ -1,0 +1,9 @@
+A-R, exponent mod 256, A mod 257: [[-1,0,0],[13,69,237]]
+4-unit words=256, constant lifts=2, filters=20480, propagated=20
+h  g  x  N  Ng  floor(H_min)  outer zero lengths
+31  8  3  1796  14368  14370  833+836
+31  16  7  1796  28736  28747  833+836
+32  12  5  1918  23016  23021  892+895
+40  14  7  3038  42532  42541  1436+1439
+48  20  10  4414  88280  88295  2108+2111
+PASS

@@ -20,6 +20,8 @@
 
 **第九篇预印本** · [两条考拉兹轨道的差值，什么时候能精确抵消？](entry-relations/README.zh-CN.md) · [英文证明](entry-relations/Relations.md) · [PDF](entry-relations/Relations.pdf) · [验证程序](entry-relations/verify.py)
 
+**第十篇预印本** · [少项和小系数，能在同一段考拉兹轨道上兼得吗？](bridge-relations/README.zh-CN.md) · [英文证明](bridge-relations/Transfer.md) · [验证程序](bridge-relations/verify.js)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$
