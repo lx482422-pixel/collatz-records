@@ -14,6 +14,8 @@
 
 **第六篇预印本** · [考拉兹路径同步的两种计时方式](two-clocks/README.zh-CN.md) · [英文证明](two-clocks/Clocks.md) · [PDF](two-clocks/Clocks.pdf) · [验证程序](two-clocks/verify.js)
 
+**第七篇预印本** · [两条考拉兹路径删去最长的几段后，还剩多久？](trimmed-runs/README.zh-CN.md) · [英文证明](trimmed-runs/Trimmed.md) · [PDF](trimmed-runs/Trimmed.pdf) · [验证程序](trimmed-runs/verify.js)
+
 我们最初的问题是，倒着走考拉兹规则，能找回多少个不同的整数？倒推时会碰到合流。比如这两条路
 
 $$

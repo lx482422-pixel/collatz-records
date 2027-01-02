@@ -1,0 +1,9 @@
+8 shifts, depths 1..12, start classes 65520 surviving 58010
+joint weighted histograms of B,T1,T2,T3,T4 PASS
+y=24 n=12 p=1/5 sum of S*(1+T2) = 685701312/244140625
+reverse two-match bound modulo 9, 54 cases PASS
+431 and 475, n=14, runs 2 4 3, final difference 6 PASS
+equal runs, k+s construction, 7 positive pairs, longest word 35955
+height gap, reflected bridge, x=2..8, longest word 4386
+rank thresholds, positive pairs 795 PASS
+PASS

@@ -14,6 +14,8 @@
 
 **Sixth preprint** · [Two clocks for synchronization of Collatz paths](two-clocks/Clocks.md) · [PDF](two-clocks/Clocks.pdf) · [Verification code](two-clocks/verify.js) · [中文说明](two-clocks/README.zh-CN.md)
 
+**Seventh preprint** · [Sharp tails after trimming matching runs in Collatz paths](trimmed-runs/Trimmed.md) · [PDF](trimmed-runs/Trimmed.pdf) · [Verification code](trimmed-runs/verify.js) · [中文说明](trimmed-runs/README.zh-CN.md)
+
 Two odd Collatz paths starting at 31 and 125 both reach 47 in one odd step. Both set a height record at 161 on step four. How many different record values remain when we count that endpoint once?
 
 The paper studies the odd map $U(x)=(3x+1)/2^{v_2(3x+1)}$. A record exceeds **every** earlier odd state, including the start. At depth $n$ we restrict the final value to $[3^n,3^{n+1})$.
